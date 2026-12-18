@@ -1,0 +1,399 @@
+{
+  "categories": [
+    {
+      "id": "cat-1",
+      "name": "Nhập môn cầm vợt",
+      "group": "Kiến thức",
+      "slug": "nhap-mon-cam-vot",
+      "description": "Kỹ thuật cầm vợt thuận tay, trái tay và làm quen với quả cầu cho người mới.",
+      "visible": true
+    },
+    {
+      "id": "cat-2",
+      "name": "Luật chơi cơ bản",
+      "group": "Kiến thức",
+      "slug": "luat-choi-co-ban",
+      "description": "Tóm tắt luật tính điểm, giao cầu và các tình huống thường gặp khi đánh đơn và đánh đôi.",
+      "visible": true
+    },
+    {
+      "id": "cat-3",
+      "name": "Bộ chân & Di chuyển",
+      "group": "Kiến thức",
+      "slug": "bo-chan-di-chuyen",
+      "description": "Tư thế thủ cầu và cách di chuyển 4 góc sân nhẹ nhàng, không bị hụt hơi.",
+      "visible": true
+    },
+    {
+      "id": "cat-4",
+      "name": "Chiến thuật & Phòng chấn thương",
+      "group": "Kiến thức",
+      "slug": "chien-thuat-phong-chan-thuong",
+      "description": "Phối hợp đánh đôi, bài khởi động 5 phút và cách bảo vệ cổ tay, cổ chân.",
+      "visible": true
+    },
+    {
+      "id": "cat-5",
+      "name": "Kỹ thuật cơ bản",
+      "group": "Video",
+      "slug": "ky-thuat-co-ban",
+      "description": "Video ngắn 60 giây hướng dẫn kỹ thuật nền tảng từ kênh @neoneocutewa.",
+      "visible": true
+    },
+    {
+      "id": "cat-6",
+      "name": "Sửa lỗi hay gặp",
+      "group": "Video",
+      "slug": "sua-loi-hay-gap",
+      "description": "Chỉ ra và khắc phục những thói quen sai phổ biến của người mới ra sân.",
+      "visible": true
+    },
+    {
+      "id": "cat-7",
+      "name": "Video hay từ cộng đồng",
+      "group": "Video",
+      "slug": "video-hay-tu-cong-dong",
+      "description": "Những clip chia sẻ mẹo tập luyện bổ ích do anh em cộng đồng đóng góp.",
+      "visible": true
+    },
+    {
+      "id": "cat-8",
+      "name": "Vợt cho người mới",
+      "group": "Review dụng cụ",
+      "slug": "vot-cho-nguoi-moi",
+      "description": "Đánh giá thực tế các mẫu vợt dễ thuần, trợ lực tốt và vừa túi tiền.",
+      "visible": true
+    },
+    {
+      "id": "cat-9",
+      "name": "Giày & Cước cầu lông",
+      "group": "Review dụng cụ",
+      "slug": "giay-cuoc-cau-long",
+      "description": "Tư vấn chọn giày bám sân, chống lật cổ chân và mức căng cước chuẩn.",
+      "visible": true
+    },
+    {
+      "id": "cat-10",
+      "name": "Tin tức cầu lông",
+      "group": "Tin tức",
+      "slug": "tin-tuc-cau-long",
+      "description": "Cập nhật giải đấu, tin phong trào và câu chuyện truyền cảm hứng.",
+      "visible": true
+    }
+  ],
+  "videos": [
+    {
+      "id": "vid-1",
+      "url": "https://www.tiktok.com/@neoneocutewa",
+      "tiktokId": null,
+      "source": "neo",
+      "sourceLabel": "Neo @neoneocutewa",
+      "title": "3 bước cầm vợt chuẩn cho người mới — Sửa ngay thói quen \"cầm chảo\"",
+      "description": "Nhìn kỹ góc đặt chữ V của ngón cái và ngón trỏ. Đổi cách cầm đúng, đánh cầu tự nhiên nhẹ tênh và không bị đau cổ tay!",
+      "category": "Kỹ thuật cơ bản",
+      "level": "Số 0 tuyệt đối",
+      "featured": true,
+      "status": "approved",
+      "createdAt": "2026-12-10"
+    },
+    {
+      "id": "vid-2",
+      "url": "https://www.tiktok.com/@neoneocutewa",
+      "tiktokId": null,
+      "source": "neo",
+      "sourceLabel": "Neo @neoneocutewa",
+      "title": "Mẹo di chuyển 2 bước đỡ cầu bỏ nhỏ không bị hụt hơi",
+      "description": "Đừng chạy lạch bạch cả bàn chân! Xem cách bật mũi chân (split step) và bước đệm để tới lưới nhanh hơn hẳn.",
+      "category": "Kỹ thuật cơ bản",
+      "level": "Số 0 tuyệt đối",
+      "featured": true,
+      "status": "approved",
+      "createdAt": "2026-12-12"
+    },
+    {
+      "id": "vid-3",
+      "url": "https://www.tiktok.com/@neoneocutewa",
+      "tiktokId": null,
+      "source": "community",
+      "sourceLabel": "Đóng góp từ Cộng đồng",
+      "title": "Bài tập vẩy cổ tay với chai nước 500ml ngay tại phòng trọ",
+      "description": "Không có sân tập vẫn luyện được lực cổ tay dẻo dai mỗi tối chỉ với 10 phút, cực hợp cho anh em văn phòng và sinh viên.",
+      "category": "Video hay từ cộng đồng",
+      "level": "Mọi trình độ",
+      "featured": true,
+      "status": "approved",
+      "createdAt": "2026-12-14"
+    },
+    {
+      "id": "vid-4",
+      "url": "https://www.tiktok.com/@neoneocutewa",
+      "tiktokId": null,
+      "source": "neo",
+      "sourceLabel": "Neo @neoneocutewa",
+      "title": "Phát cầu trái tay đánh đôi sao cho sát mép lưới mà không rúc lưới?",
+      "description": "Chỉnh lại góc mặt vợt và điểm thả cầu trước thân người — tỷ lệ qua lưới tăng rõ rệt ngay từ set đầu tiên.",
+      "category": "Sửa lỗi hay gặp",
+      "level": "Số 0 tuyệt đối",
+      "featured": true,
+      "status": "approved",
+      "createdAt": "2026-12-15"
+    },
+    {
+      "id": "vid-5",
+      "url": "https://www.tiktok.com/@neoneocutewa",
+      "tiktokId": null,
+      "source": "neo",
+      "sourceLabel": "Neo @neoneocutewa",
+      "title": "Vì sao bạn phông cầu hết sức mà cầu chỉ bay đến giữa sân?",
+      "description": "Bí quyết nằm ở động tác xoay hông - vai và thả lỏng cổ tay ở thời điểm chạm cầu thay vì gồng cứng bắp tay.",
+      "category": "Sửa lỗi hay gặp",
+      "level": "Đã biết đánh cơ bản",
+      "featured": false,
+      "status": "approved",
+      "createdAt": "2026-12-16"
+    },
+    {
+      "id": "vid-6",
+      "url": "https://www.tiktok.com/@neoneocutewa",
+      "tiktokId": null,
+      "source": "community",
+      "sourceLabel": "Đóng góp từ Cộng đồng",
+      "title": "5 phút khởi động kỹ khớp vai và cổ chân trước khi bước vào sân",
+      "description": "Checklist giãn cơ đơn giản giúp người mới tránh tình trạng căng cơ đùi sau và lật cổ chân khi cứu cầu.",
+      "category": "Video hay từ cộng đồng",
+      "level": "Mọi trình độ",
+      "featured": false,
+      "status": "approved",
+      "createdAt": "2026-12-17"
+    }
+  ],
+  "posts": [
+    {
+      "id": "post-1",
+      "type": "knowledge",
+      "category": "Nhập môn cầm vợt",
+      "stage": "Chặng 1",
+      "title": "Quy tắc \"Bắt Tay\" giúp bạn cầm vợt chuẩn ngay từ phút đầu tiên",
+      "excerpt": "80% người mới bị đau cổ tay và đánh cầu yếu vì cầm vợt kiểu \"cầm chảo\". Xem ngay mẹo đặt ngón cái và ngón trỏ để xoay vợt linh hoạt chỉ trong 30 giây.",
+      "content": "### Tại sao không nên cầm vợt kiểu \"cầm chảo\"?\nRất nhiều bạn mới ra sân cầm vợt giống như đang cầm chiếc chảo rán: lòng bàn tay áp sát vào mặt phẳng rộng của cán vợt. Cách cầm này giúp bạn dễ gạt cầu trước mặt, nhưng lại khóa cứng cổ tay khi đánh cầu cao trên đầu và cực kỳ khó xoay sang trái tay.\n\n### 3 bước áp dụng quy tắc Bắt Tay (Forehand Grip)\n1. **Dựng đứng mặt vợt:** Đặt mặt vợt vuông góc với mặt đất (cạnh vợt hướng xuống sàn).\n2. **Đặt tay như bắt tay:** Đưa bàn tay thuận từ phía trước đặt vào cán vợt như đang bắt tay một người bạn.\n3. **Tạo hình chữ V:** Khe giữa ngón cái và ngón trỏ tạo thành hình chữ V nằm dọc trên cạnh vát nhỏ của cán vợt. Giữ thả lỏng các ngón tay, chỉ siết nhẹ đúng khoảnh khắc chạm cầu.\n\n### Mẹo tự kiểm tra tại nhà\nHãy cầm vợt đúng tư thế Bắt Tay rồi thử tâng cầu liên tục 20 lần. Nếu bạn có thể xoay nhẹ cổ tay trái - phải mà không thấy cấn hay gồng vai, bạn đã đi đúng hướng!",
+      "image": "/images/coach-grip.jpg",
+      "readTime": "4 phút đọc",
+      "level": "Số 0 tuyệt đối",
+      "tags": ["CáchCầmVợtĐúng", "NhậpMôn", "Số0"],
+      "linkedVideoId": "vid-1",
+      "status": "published",
+      "createdAt": "2026-12-10"
+    },
+    {
+      "id": "post-2",
+      "type": "knowledge",
+      "category": "Luật chơi cơ bản",
+      "stage": "Chặng 1",
+      "title": "Tóm tắt luật cầu lông đánh đôi dễ hiểu nhất cho người lần đầu ra sân",
+      "excerpt": "Giao cầu ô nào? Khi nào đổi bên? Cầu chạm vạch tính trong hay ngoài? Ghi nhớ nhanh không cần đọc văn bản luật dài dòng.",
+      "content": "### 1. Cách tính điểm 21 cực dễ nhớ\n- Mỗi set đấu chạm **21 điểm** thắng (nếu hòa 20-20 thì đánh cách biệt 2 điểm, tối đa 30 điểm).\n- Ghi điểm trực tiếp ở mọi pha cầu (bên nào thắng pha cầu đó là có 1 điểm và giành quyền giao cầu).\n\n### 2. Giao cầu ô chẵn hay ô lẻ?\n- Khi điểm của đội bạn đang là **số chẵn (0, 2, 4, 6...)**: người đứng ở **ô bên phải** giao chéo sang ô bên phải đối diện.\n- Khi điểm của đội bạn đang là **số lẻ (1, 3, 5, 7...)**: người đứng ở **ô bên trái** giao chéo sang ô bên trái đối diện.\n- Chỉ đổi vị trí trái/phải với đồng đội khi **đội mình đang giao cầu và ghi thêm được điểm**.\n\n### 3. Cầu chạm vạch tính trong hay ngoài?\nCầu rơi chạm trúng bất kỳ phần nào của đường vạch biên hợp lệ đều được tính là **TRONG SÂN**.",
+      "image": "/images/hero-badminton.jpg",
+      "readTime": "3 phút đọc",
+      "level": "Người mới",
+      "tags": ["LuậtĐánhĐôi", "GiaoCầu", "NgườiMới"],
+      "linkedVideoId": "vid-4",
+      "status": "published",
+      "createdAt": "2026-12-11"
+    },
+    {
+      "id": "post-3",
+      "type": "knowledge",
+      "category": "Bộ chân & Di chuyển",
+      "stage": "Chặng 2",
+      "title": "Bí quyết di chuyển 4 góc sân nhẹ nhàng — Không cần chạy hụt hơi",
+      "excerpt": "Học bước đệm Split-step và nguyên tắc luôn quay về tâm sân để bạn đón cầu chủ động thay vì chạy đuổi theo quả cầu.",
+      "content": "### Sai lầm lớn nhất của người mới\nĐứng thẳng hai chân chờ đối thủ đánh xong mới cuống cuồng chạy theo cầu. Điều này khiến bạn luôn đến muộn nửa nhịp và rất nhanh mỏi gối.\n\n### Nguyên tắc 3 bước vàng:\n1. **Tư thế thủ cầu (Ready Stance):** Hai chân rộng hơn vai một chút, chùng nhẹ đầu gối, trọng tâm dồn lên nửa bàn chân trước, vợt giơ cao ngang ngực.\n2. **Nhịp bật Split-step:** Đúng khoảnh khắc đối thủ vung vợt chạm cầu, bạn nhún nhẹ bật tách hai mũi chân để tạo đà bung sang 4 hướng.\n3. **Luôn bước chân thuận lên trước khi chạm cầu:** Dù đánh cầu trên lưới hay lùi cuối sân, chân cùng bên tay cầm vợt sẽ giúp giữ thăng bằng và thu hồi về tâm sân nhanh nhất.",
+      "image": "/images/community-court.jpg",
+      "readTime": "5 phút đọc",
+      "level": "Thực hành trên sân",
+      "tags": ["DiChuyển4Góc", "BộChân", "KỹThuật"],
+      "linkedVideoId": "vid-2",
+      "status": "published",
+      "createdAt": "2026-12-12"
+    },
+    {
+      "id": "post-4",
+      "type": "knowledge",
+      "category": "Chiến thuật & Phòng chấn thương",
+      "stage": "Chặng 3",
+      "title": "Đứng đâu trên sân khi đánh đôi để không \"giẫm chân\" đồng đội?",
+      "excerpt": "Hiểu quy tắc xoay vòng công - thủ (trước sau và hai bên) giúp bạn và bạn đánh cặp phối hợp ăn ý ngay từ buổi đầu ghép sân.",
+      "content": "### Ghi nhớ quy tắc 2 chữ: CÔNG (Trước - Sau) & THỦ (Hai Bên)\n- **Khi đội bạn tấn công (cầu bay cao cho đồng đội đập hoặc bỏ nhỏ ép đối thủ hất cầu lên):** Một người đứng phía trước bắt lưới, người còn lại lùi phía sau bao toàn bộ phần sân cuối để đập cầu.\n- **Khi đội bạn phòng thủ (vừa phông cầu hoặc hất cầu cao sang sân đối thủ):** Cả hai lập tức tách sang **hai bên trái - phải** (mỗi người chia đôi một nửa chiều dọc sân) để sẵn sàng đỡ cú đập.\n\n### Lưu ý giao tiếp nhỏ mà hiệu quả\nKhi cầu rơi vào khoảng giữa hai người, hãy hô ngắn gọn **\"Của em!\"** hoặc **\"Em bắt!\"** để cả hai không cùng lao vào va vợt làm gãy vợt rất đáng tiếc.",
+      "image": "/images/hero-badminton.jpg",
+      "readTime": "4 phút đọc",
+      "level": "Đánh phong trào",
+      "tags": ["LuậtĐánhĐôi", "ChiếnThuật", "AnToàn"],
+      "linkedVideoId": "vid-5",
+      "status": "published",
+      "createdAt": "2026-12-13"
+    },
+    {
+      "id": "post-5",
+      "type": "review",
+      "category": "Vợt cho người mới",
+      "stage": "",
+      "title": "Top 5 cây vợt cầu lông dưới 1 triệu \"dễ thuần\" nhất cho người mới (2026)",
+      "excerpt": "Thân vợt dẻo trợ lực tốt, trọng lượng 4U vừa tay, đánh phông cầu cuối sân không bị mỏi và độ bền khung cao.",
+      "content": "### Tiêu chí chọn vợt cho người mới bắt đầu\nĐừng vội mua vợt của các tay vợt chuyên nghiệp (vì thân rất cứng và đầu cực nặng, đánh vài buổi là đau vai). Hãy chọn:\n- **Trọng lượng:** 4U (khoảng 80–84g) hoặc 5U nếu cổ tay yếu.\n- **Độ cứng thân vợt:** Dẻo (Flexible) hoặc Trung bình để trợ lực phông cầu.\n- **Điểm cân bằng:** Cân bằng (Even Balance) dễ công thủ toàn diện.\n\n### Gợi ý nổi bật phân khúc dưới 1 triệu\n1. **Yonex Astrox 01 Feel / Ability** — Nhẹ tay, cực kỳ dễ làm quen, bền bỉ.\n2. **Lining Windstorm / Calibar dòng phổ thông** — Khung chắc, vung thoát gió.\n3. **Kumpoo Power Control K520 Pro** — Cây vợt \"quốc dân\" cho học sinh sinh viên với mức giá rất dễ chịu.\n4. **Victor Thruster K / Arrow Speed bản nhập môn** — Cầm đầm tay, kiểm soát cầu tốt.\n5. **Felet Woven / Venson dòng 4U** — Giá mềm, chịu mức căng tốt, thiết kế trẻ trung.",
+      "image": "/images/gear-racket.jpg",
+      "readTime": "6 phút đọc",
+      "level": "Ngân sách < 1 triệu",
+      "tags": ["ChọnVợtNgườiMới", "ReviewDụngCụ"],
+      "priceTier": "500k – 1 triệu",
+      "beginnerRating": 5,
+      "pros": ["Thân dẻo trợ lực phông cầu cuối sân rất nhàn", "Giá dễ tiếp cận, lỡ va vợt không quá xót", "Trọng lượng 4U hợp thể lực đại đa số người Việt"],
+      "cons": ["Không phù hợp nếu bạn thích đập cầu uy lực nặng tay", "Cước tặng kèm mặc định thường hơi chùng sau 2-3 tuần"],
+      "linkedVideoId": "vid-1",
+      "status": "published",
+      "createdAt": "2026-12-14"
+    },
+    {
+      "id": "post-6",
+      "type": "review",
+      "category": "Giày & Cước cầu lông",
+      "stage": "",
+      "title": "Cách chọn mức căng cước (số kg) chuẩn cho người mới: Đừng ham căng 11kg!",
+      "excerpt": "Nhiều bạn mới tập đòi căng 11–12kg cho \"nổ tiếng\" nhưng đánh toàn cạch vợt và đau tay. Đây là mức kg lý tưởng giúp cầu đi thoát hơn.",
+      "content": "### Tại sao mới chơi không nên căng quá cao?\nCước càng căng (11kg trở lên), mặt lưới càng cứng giống như tấm ván: lực nảy tự nhiên giảm đi và bạn phải dùng sức cổ tay rất lớn để đẩy cầu đi. Nếu kỹ thuật tiếp xúc cầu chưa chuẩn, mặt lưới cứng sẽ truyền lực rung thẳng vào khớp cổ tay và khuỷu tay.\n\n### Bảng khuyến nghị mức căng chuẩn\n- **Người mới tinh (Nữ / cổ tay yếu):** **9.0 kg – 9.5 kg**\n- **Người mới tinh (Nam / thể lực trung bình):** **9.5 kg – 10.0 kg**\n- **Đã chơi 6 tháng – 1 năm, biết phát lực cổ tay:** **10.5 kg – 11.0 kg**\n\n### Loại cước khuyên dùng cho người mới\nƯu tiên các dòng cước bền, trợ lực tốt như **Yonex BG65** hoặc **Yonex BG65 Ti** (đánh bền 2–3 tháng mới đứt, tiết kiệm chi phí thay cước).",
+      "image": "/images/gear-racket.jpg",
+      "readTime": "4 phút đọc",
+      "level": "Phải đọc",
+      "tags": ["CướcCầuLông", "ReviewDụngCụ", "ĐauVaiKhiPhôngCầu"],
+      "priceTier": "Dưới 500k",
+      "beginnerRating": 5,
+      "pros": ["Giúp cầu bay sâu cuối sân mà không cần gồng tay", "Bảo vệ cổ tay và khuỷu tay khỏi chấn thương", "Tiết kiệm chi phí vì cước căng vừa phải ít bị đứt vặt"],
+      "cons": ["Tiếng nổ không đanh bằng mức 11.5kg của dân đánh lâu năm"],
+      "linkedVideoId": "vid-5",
+      "status": "published",
+      "createdAt": "2026-12-15"
+    },
+    {
+      "id": "post-7",
+      "type": "review",
+      "category": "Giày & Cước cầu lông",
+      "stage": "",
+      "title": "Giày cầu lông 500k–900k có đủ êm và chống lật cổ chân khi mới tập?",
+      "excerpt": "So sánh độ bám sân thảm, độ thoáng khí và độ bền keo của các mẫu giày quốc dân được cộng đồng phong trào tin dùng.",
+      "content": "### Lời khuyên thật lòng từ Neo\n*\"Thà đầu tư một đôi giày cầu lông tốt trước khi mua cây vợt đắt tiền. Vợt xịn giúp đánh sướng hơn, nhưng giày chuẩn mới là thứ giữ đôi chân bạn không chấn thương.\"*\n\n### Tại sao không nên mang giày chạy bộ (Running) đi đánh cầu?\nGiày chạy bộ thiết kế để chạy thẳng về phía trước, đế dày và mềm. Khi đánh cầu lông, bạn phải phanh gấp và chuyển hướng ngang liên tục — mang giày chạy bộ rất dễ gây **lật cổ chân**.\n\n### Tiêu chí chọn giày cầu lông giá 500k–900k\n- Đế cao su non (gum sole) chống trơn trượt trên cả sân thảm và sân xi măng.\n- Form ôm vừa bàn chân người Việt, phần gót có đệm giảm chấn.\n- Các mẫu đáng tin cậy: Kawasaki (dòng K063/K086), Lefus, Kumpoo hoặc Yonex dòng cơ bản (Velo/Akayu).",
+      "image": "/images/community-court.jpg",
+      "readTime": "5 phút đọc",
+      "level": "Bảo vệ cổ chân",
+      "tags": ["GiàyCầuLông", "ChốngChấnThương", "ReviewDụngCụ"],
+      "priceTier": "500k – 1 triệu",
+      "beginnerRating": 5,
+      "pros": ["Đế bám sân cực tốt, phanh gấp tự tin", "Giá hợp túi tiền sinh viên và người mới tập", "Giảm rõ rệt nguy cơ lật sơ mi cổ chân"],
+      "cons": ["Lót giày mặc định ở tầm giá dưới 700k hơi mỏng, có thể nâng cấp thêm miếng lót êm 50k"],
+      "linkedVideoId": "vid-6",
+      "status": "published",
+      "createdAt": "2026-12-16"
+    },
+    {
+      "id": "post-8",
+      "type": "news",
+      "category": "Tin tức cầu lông",
+      "stage": "",
+      "title": "Lịch thi đấu & Phong độ các tay vợt Việt Nam tại đấu trường quốc tế tuần này",
+      "excerpt": "Cập nhật nhanh bảng đấu, lịch phát sóng và những pha cầu bản lĩnh nhất của Nguyễn Thùy Linh, Lê Đức Phát để anh em tiện theo dõi.",
+      "content": "### Nhịp đập cầu lông Việt Nam\nCuối tuần này, người hâm mộ cầu lông nước nhà tiếp tục dõi theo hành trình của các tay vợt hàng đầu Việt Nam tại hệ thống giải BWF World Tour.\n\n### Điểm đáng học hỏi từ các tay vợt đỉnh cao dành cho người mới\nKhi xem trận đấu, thay vì chỉ nhìn những cú đập sấm sét, các bạn mới chơi hãy để ý:\n1. Cách họ **luôn thu vợt về vị trí cao trước ngực** ngay sau mỗi cú đánh.\n2. Cách họ **giữ bình tĩnh sau một pha đánh hỏng**, lau mồ hôi, hít sâu và bước vào điểm tiếp theo.",
+      "image": "/images/hero-badminton.jpg",
+      "readTime": "3 phút đọc",
+      "level": "Tin giải đấu",
+      "tags": ["TinTức", "CầuLôngViệtNam"],
+      "status": "published",
+      "createdAt": "2026-12-16"
+    },
+    {
+      "id": "post-9",
+      "type": "news",
+      "category": "Tin tức cầu lông",
+      "stage": "",
+      "title": "Xu hướng sân cầu lông mở mới và mẹo săn giờ vàng thuê sân giá sinh viên",
+      "excerpt": "Tổng hợp kinh nghiệm đặt sân giờ đẹp, chia tiền sân hợp lý cho nhóm người mới tự tổ chức đánh giao lưu cuối tuần.",
+      "content": "### Đi đánh cầu lông tốn bao nhiêu tiền một buổi?\nNếu bạn rủ thêm 3–5 người bạn cùng trình độ để ghép một sân 2 tiếng:\n- Tiền sân giờ thường (hoặc trưa/sáng cuối tuần): khoảng 70.000đ – 110.000đ/giờ.\n- Tiền 1 ống cầu dùng trong 2 tiếng: khoảng 220.000đ – 260.000đ.\n- Chia đều cho 6 người, mỗi bạn chỉ tốn khoảng **55.000đ – 75.000đ cho 2 tiếng vận động hết mình**!\n\n### Mẹo săn sân cho nhóm mới\nƯu tiên đặt khung 17h–18h hoặc sáng thứ 7, Chủ nhật và giữ lịch cố định hàng tuần để được chủ sân ưu đãi giá tháng.",
+      "image": "/images/community-court.jpg",
+      "readTime": "4 phút đọc",
+      "level": "Phong trào",
+      "tags": ["TinPhongTrào", "TiếtKiệm"],
+      "status": "published",
+      "createdAt": "2026-12-17"
+    },
+    {
+      "id": "post-10",
+      "type": "news",
+      "category": "Tin tức cầu lông",
+      "stage": "",
+      "title": "Từ \"người ngại chạy bộ\" đến 3 buổi cầu lông mỗi tuần — Câu chuyện cộng đồng",
+      "excerpt": "Cầu lông không đòi hỏi bạn phải giỏi ngay lập tức; chỉ cần bạn kiên trì bước ra sân tuần thứ hai.",
+      "content": "### Câu chuyện của Minh Anh (26 tuổi, TP.HCM)\n\"Trước đây mình mua thẻ gym rồi bỏ sau 2 tuần vì chạy máy rất chán. Tình cờ xem được video sửa cách cầm vợt của Neo trên TikTok, mình đánh liều mua đôi giày bám sân và đi đánh vãng lai ở nhóm Newbie gần nhà.\n\nBuổi đầu mình đánh hụt phải đến 10 quả, nhưng mọi người ai cũng vui vẻ chỉ từng chút một. Bây giờ sau 3 tháng, mình giảm được 4kg, hết đau lưng dân văn phòng và có thêm một hội bạn thân cuối tuần nào cũng rủ nhau ra sân.\"",
+      "image": "/images/community-court.jpg",
+      "readTime": "3 phút đọc",
+      "level": "Truyền cảm hứng",
+      "tags": ["TruyềnCảmHứng", "CộngĐồng"],
+      "status": "published",
+      "createdAt": "2026-12-18"
+    }
+  ],
+  "communityPosts": [
+    {
+      "id": "comm-1",
+      "author": "Hoàng Nam",
+      "level": "Số 0 tuyệt đối",
+      "topic": "Hỏi đáp kỹ thuật",
+      "title": "Mình mới chơi 2 tuần nhưng đánh xong hay bị ê bả vai phải, có phải do cầm vợt sai?",
+      "content": "Mỗi lần phông cầu từ cuối sân về là mình phải gồng hết sức, hôm sau ngủ dậy thấy ê ẩm vai phải. Nhờ Neo và mọi người tư vấn giúp mình cách sửa với ạ!",
+      "likes": 18,
+      "createdAt": "2026-12-16",
+      "replies": [
+        {
+          "id": "rep-1",
+          "author": "Neo (@neoneocutewa)",
+          "isAdmin": true,
+          "content": "Chào Nam! Rất đúng đó, 90% bị đau vai là do mình dùng sức vai đập xuống thay vì xoay hông và thả lỏng cổ tay lúc vung vợt, cộng thêm điểm tiếp xúc cầu bị lùi về sau đầu. Nam xem lại video bài Chặng 1 + Chặng 2 và thử tập vẩy cổ tay nhẹ với chai nước trước nhé!",
+          "createdAt": "2026-12-16"
+        },
+        {
+          "id": "rep-2",
+          "author": "Minh Thư",
+          "isAdmin": false,
+          "content": "Mình cũng từng bị y chang, sau chuyển sang căng cước 9.5kg với thả lỏng tay trước khi chạm cầu là hết đau vai luôn bạn ơi.",
+          "createdAt": "2026-12-17"
+        }
+      ]
+    },
+    {
+      "id": "comm-2",
+      "author": "Thu Hà",
+      "level": "Mới đánh 1 tháng",
+      "topic": "Tư vấn dụng cụ",
+      "title": "Nữ cao 1m58, cổ tay hơi yếu nên chọn vợt 4U hay 5U và căng mấy kg ạ?",
+      "content": "Ngân sách của mình tầm 700-900k, chủ yếu đánh phong trào vui vẻ cuối tuần cùng đồng nghiệp.",
+      "likes": 12,
+      "createdAt": "2026-12-17",
+      "replies": [
+        {
+          "id": "rep-3",
+          "author": "Tuấn Kiệt",
+          "isAdmin": false,
+          "content": "Bạn thử vợt 5U hoặc 4U nhẹ đầu thân dẻo, đan lưới tầm 9kg–9.5kg là đánh rất thoát cầu và không bị mỏi tay đâu!",
+          "createdAt": "2026-12-17"
+        }
+      ]
+    },
+    {
+      "id": "comm-3",
+      "author": "Quốc Bảo",
+      "level": "Đánh phong trào",
+      "topic": "Tìm hội đánh cầu",
+      "title": "Tìm nhóm Newbie đánh cầu buổi tối thứ 3 - thứ 5 khu vực Cầu Giấy / Hà Nội",
+      "content": "Mình mới biết luật đánh đôi và cầm vợt cơ bản, muốn tìm nhóm vui vẻ hòa đồng không đặt nặng thắng thua để tập đều.",
+      "likes": 9,
+      "createdAt": "2026-12-18",
+      "replies": []
+    }
+  ]
+}

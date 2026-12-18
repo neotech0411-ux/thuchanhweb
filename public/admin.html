@@ -1,0 +1,275 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Cổng Quản Trị Admin — Tất Tần Tật Về Cầu Lông</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="/css/styles.css" />
+  <style>
+    .admin-login-screen {
+      min-height: 100vh;
+      background: linear-gradient(145deg, var(--navy) 0%, #14325B 100%);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      padding: 20px;
+    }
+    .admin-login-card {
+      width: 100%;
+      max-width: 440px;
+      background: var(--white);
+      border-radius: var(--radius-lg);
+      padding: 34px 30px;
+      box-shadow: var(--shadow-lg);
+      border-top: 6px solid var(--gold);
+    }
+    .admin-shell {
+      display: grid;
+      grid-template-columns: 270px 1fr;
+      min-height: 100vh;
+      background: var(--cream);
+    }
+    .admin-sidebar {
+      background: var(--navy);
+      color: var(--white);
+      padding: 24px 18px;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      position: sticky;
+      top: 0;
+      height: 100vh;
+    }
+    .admin-nav {
+      list-style: none;
+      margin: 24px 0 0;
+      padding: 0;
+      display: grid;
+      gap: 6px;
+    }
+    .admin-nav button,
+    .admin-nav a {
+      width: 100%;
+      text-align: left;
+      padding: 11px 14px;
+      border-radius: 10px;
+      border: none;
+      background: transparent;
+      color: rgba(255, 255, 255, 0.84);
+      font-size: 0.92rem;
+      font-weight: 600;
+      cursor: pointer;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      transition: background 0.15s ease, color 0.15s ease;
+    }
+    .admin-nav button:hover,
+    .admin-nav a:hover {
+      background: rgba(255, 255, 255, 0.08);
+      color: var(--white);
+    }
+    .admin-nav button.is-active {
+      background: var(--gold);
+      color: var(--navy);
+      font-weight: 800;
+    }
+    .admin-main {
+      padding: 28px 32px;
+      overflow-x: hidden;
+    }
+    .admin-topbar {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 16px;
+      flex-wrap: wrap;
+      margin-bottom: 24px;
+    }
+    .stats-grid {
+      display: grid;
+      grid-template-columns: repeat(4, 1fr);
+      gap: 16px;
+      margin-bottom: 26px;
+    }
+    .stat-card {
+      background: var(--white);
+      border-radius: var(--radius-md);
+      padding: 18px 20px;
+      border: 1px solid var(--border-light);
+      box-shadow: var(--shadow-sm);
+    }
+    .stat-card .stat-num {
+      font-size: 1.9rem;
+      font-weight: 800;
+      color: var(--navy);
+      line-height: 1.1;
+      margin: 8px 0 4px;
+    }
+    .admin-panel {
+      background: var(--white);
+      border-radius: var(--radius-md);
+      padding: 22px 24px;
+      border: 1px solid var(--border-light);
+      box-shadow: var(--shadow-sm);
+    }
+    .admin-table-wrap {
+      overflow-x: auto;
+      margin-top: 14px;
+    }
+    .admin-table {
+      width: 100%;
+      border-collapse: collapse;
+      font-size: 0.9rem;
+    }
+    .admin-table th,
+    .admin-table td {
+      padding: 12px 12px;
+      text-align: left;
+      border-bottom: 1px solid var(--border-light);
+      vertical-align: middle;
+    }
+    .admin-table th {
+      font-size: 0.8rem;
+      text-transform: uppercase;
+      letter-spacing: 0.04em;
+      color: var(--text-muted);
+      background: var(--cream);
+    }
+    .row-actions {
+      display: flex;
+      gap: 6px;
+      flex-wrap: wrap;
+    }
+    .btn--danger {
+      background: #FEE2E2;
+      color: #991B1B;
+      border: 1px solid #FECACA;
+    }
+    .btn--danger:hover {
+      background: var(--danger);
+      color: var(--white);
+    }
+    @media (max-width: 960px) {
+      .admin-shell {
+        grid-template-columns: 1fr;
+      }
+      .admin-sidebar {
+        height: auto;
+        position: static;
+      }
+      .stats-grid {
+        grid-template-columns: repeat(2, 1fr);
+      }
+    }
+    @media (max-width: 600px) {
+      .stats-grid {
+        grid-template-columns: 1fr;
+      }
+      .admin-main {
+        padding: 18px 16px;
+      }
+    }
+  </style>
+</head>
+<body>
+  <!-- LOGIN VIEW -->
+  <div id="loginView" class="admin-login-screen">
+    <div class="admin-login-card">
+      <div style="display:flex; align-items:center; gap:10px; margin-bottom:14px;">
+        <span class="badge badge--gold">Admin Portal</span>
+        <a href="/" style="font-size:0.84rem; color:var(--teal); font-weight:700; margin-left:auto;">← Về trang chủ</a>
+      </div>
+      <h1 style="margin:0 0 8px; font-size:1.45rem;">Cổng Quản Trị — Tất Tần Tật Về Cầu Lông</h1>
+      <p style="margin:0 0 18px; font-size:0.9rem; color:var(--text-body);">
+        Đăng nhập để cập nhật video TikTok (@neoneocutewa), bài viết kiến thức, tin tức và review dụng cụ.
+      </p>
+
+      <div id="loginError" style="display:none; background:#FEF2F2; color:#991B1B; padding:10px 12px; border-radius:8px; font-size:0.86rem; font-weight:600; margin-bottom:14px;"></div>
+
+      <form id="loginForm">
+        <div class="field">
+          <label for="loginEmail">Email quản trị</label>
+          <input id="loginEmail" type="text" required value="admin@tattantatcaulong.vn" />
+        </div>
+        <div class="field">
+          <label for="loginPassword">Mật khẩu</label>
+          <input id="loginPassword" type="password" required value="neo2026" />
+        </div>
+        <button type="submit" class="btn btn--navy" style="width:100%;">Đăng nhập vào trang quản trị</button>
+      </form>
+
+      <div style="margin-top:16px; padding:10px 12px; background:var(--cream); border-radius:8px; font-size:0.8rem; color:var(--text-body);">
+        <strong>Tài khoản mẫu:</strong> <code>admin@tattantatcaulong.vn</code> / Mật khẩu: <code>neo2026</code>
+      </div>
+    </div>
+  </div>
+
+  <!-- DASHBOARD SHELL -->
+  <div id="adminShell" class="admin-shell" style="display:none;">
+    <aside class="admin-sidebar">
+      <div>
+        <div class="brand">
+          <div class="brand-crest" aria-hidden="true">🏸</div>
+          <div class="brand-text">
+            <span class="brand-title">Quản Trị Neo</span>
+            <span class="brand-sub">Tất Tần Tật Cầu Lông</span>
+          </div>
+        </div>
+
+        <ul class="admin-nav" id="adminNav">
+          <li><button type="button" class="is-active" data-tab="overview">Tổng quan (Dashboard)</button></li>
+          <li><button type="button" data-tab="categories">Quản lý Danh mục</button></li>
+          <li><button type="button" data-tab="videos">Kho Video TikTok</button></li>
+          <li><button type="button" data-tab="articles">Kiến thức &amp; Tin tức</button></li>
+          <li><button type="button" data-tab="reviews">Bài Review Dụng cụ</button></li>
+          <li>
+            <button type="button" data-tab="submissions">
+              <span>Đề xuất Cộng đồng</span>
+              <span class="badge badge--teal" id="pendingBadge" style="display:none;">0</span>
+            </button>
+          </li>
+          <li style="margin-top:10px; border-top:1px solid rgba(255,255,255,0.12); padding-top:10px;">
+            <a href="/" target="_blank">Xem trang người dùng ↗</a>
+          </li>
+        </ul>
+      </div>
+
+      <button type="button" id="logoutBtn" class="btn btn--outline-white btn--sm" style="width:100%;">Đăng xuất</button>
+    </aside>
+
+    <main class="admin-main">
+      <div class="admin-topbar">
+        <div>
+          <h1 id="tabHeading" style="margin:0 0 4px; font-size:1.5rem;">Xin chào Neo / Admin!</h1>
+          <p id="tabSubheading" style="margin:0; font-size:0.92rem; color:var(--text-body);">
+            Hôm nay chúng ta cập nhật nội dung gì cho cộng đồng?
+          </p>
+        </div>
+        <div style="display:flex; gap:10px; flex-wrap:wrap;">
+          <button type="button" class="btn btn--teal btn--sm" id="quickAddVideoBtn">+ Thêm link video TikTok mới</button>
+          <button type="button" class="btn btn--navy btn--sm" id="quickAddKnowledgeBtn">+ Viết bài kiến thức / tin tức</button>
+          <button type="button" class="btn btn--gold btn--sm" id="quickAddReviewBtn">+ Tạo bài review dụng cụ</button>
+        </div>
+      </div>
+
+      <div id="adminContent"></div>
+    </main>
+  </div>
+
+  <!-- ADMIN MODAL -->
+  <div class="modal-backdrop" id="adminModal" aria-hidden="true">
+    <div class="modal-dialog" role="dialog" aria-modal="true">
+      <button type="button" class="modal-close" id="adminModalClose" aria-label="Đóng">×</button>
+      <div id="adminModalBody"></div>
+    </div>
+  </div>
+
+  <div class="toast" id="adminToast"></div>
+
+  <script src="/js/admin.js"></script>
+</body>
+</html>

@@ -1,0 +1,11 @@
+{
+  "name": "tat-tan-tat-ve-cau-long",
+  "version": "1.0.0",
+  "description": "Website chia sẻ kiến thức, video TikTok (@neoneocutewa), review dụng cụ và cộng đồng cầu lông Việt Nam",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "author": "Tất Tần Tật Về Cầu Lông",
+  "license": "MIT"
+}
